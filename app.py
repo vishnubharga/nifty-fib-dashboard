@@ -1,4 +1,4 @@
-
+import streamlit as st
 from kiteconnect import KiteConnect
 import pandas as pd
 from datetime import datetime, timedelta
@@ -8,14 +8,29 @@ import time
 # ======================
 # CONFIG (ADD YOUR KEYS)
 # ======================
-API_KEY = "26zz3lhnxqlq6w17"
-ACCESS_TOKEN = "HH9ll0SZK7XA4f1I05YlLrPLL1XTDP0I"
 
-BOT_TOKEN = "8915783338:AAEnhQtsWe3-ulvSG_w38Y5RbmmapLtzcWI"
-CHAT_ID = "899699527"
+
+# 2. API SETUP (REPLACE OLD HARD-CODED KEYS HERE)
+API_KEY = st.secrets["API_KEY"]
+ACCESS_TOKEN = st.secrets["ACCESS_TOKEN"]
 
 kite = KiteConnect(api_key=API_KEY)
 kite.set_access_token(ACCESS_TOKEN)
+
+# 3. YOUR FUNCTIONS START HERE
+def get_atm():
+    ...
+
+def fib():
+    ...
+
+# 4. MAIN LOGIC
+def run():
+    ...
+
+
+BOT_TOKEN = "8915783338:AAEnhQtsWe3-ulvSG_w38Y5RbmmapLtzcWI"
+CHAT_ID = "899699527"
 
 # ======================
 # TELEGRAM
